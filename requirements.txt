@@ -1,0 +1,7 @@
+# BinVault-CLI
+# No external dependencies required for core functionality
+# Python 3.8+ standard library only
+
+# Optional enhancements (uncomment if needed):
+# rich>=13.0.0    # Enhanced terminal output
+# textual>=0.40.0 # TUI dashboard mode
